@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Model files (optional - keep model.h5 uncommented to exclude large files)
+*.h5
+*.pkl
+*.joblib
+
+# Data files (optional - keep data files large datasets)
+# data/raw_stock_data.csv
+
+# Output files
+outputs/*.png
+outputs/*.log
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+output.log
